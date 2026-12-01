@@ -1,0 +1,3 @@
+$kind: collection
+description: Excluir primeiro o pedido para liberar as chaves estrangeiras; depois excluir cliente e produto.
+order: 4000

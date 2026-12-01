@@ -1,0 +1,7 @@
+$kind: collection
+description: Coleção de testes CRUD da API Baozi Store. Execute os POSTs antes dos GETs e DELETEs. Os IDs são capturados automaticamente após os POSTs.
+variables:
+  baseUrl: http://localhost:8080
+  clienteId: "1"
+  produtoId: "1"
+  pedidoId: "1"

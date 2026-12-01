@@ -1,0 +1,17 @@
+
+digraph UML {
+ graph [rankdir=LR, splines=true, nodesep=0.28, ranksep=0.8, bgcolor="white", pad=0.2];
+ node [fontname="Arial", fontsize=9];
+ edge [fontname="Arial", fontsize=8, color="#333333"];
+ actor [shape=plaintext, label="Usuário da API"];
+ subgraph cluster_api {
+  label="API Baozi Store"; style="rounded"; color="#555555"; fontsize=12; fontname="Arial";
+  node [shape=ellipse, style="solid", margin="0.12,0.08"];
+  c1 [label="Cadastrar cliente"]; c2 [label="Listar clientes"]; c3 [label="Consultar cliente\\npor ID"]; c4 [label="Excluir cliente"];
+  p1 [label="Cadastrar produto"]; p2 [label="Listar produtos"]; p3 [label="Consultar produto\\npor ID"]; p4 [label="Excluir produto"];
+  o1 [label="Registrar pedido"]; o2 [label="Listar pedidos"]; o3 [label="Consultar pedido\\npor ID"]; o4 [label="Excluir pedido"];
+ }
+ actor -> c1; actor -> c2; actor -> c3; actor -> c4;
+ actor -> p1; actor -> p2; actor -> p3; actor -> p4;
+ actor -> o1; actor -> o2; actor -> o3; actor -> o4;
+}

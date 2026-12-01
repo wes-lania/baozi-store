@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{baseUrl}}/produtos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nome": "Pão Chinês Tradicional",
+      "preco": 8.50,
+      "estoque": true
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Status 201 - produto criado', function () { pm.response.to.have.status(201); });
+      const body = pm.response.json();
+      pm.collectionVariables.set('produtoId', body.id);
+    language: text/javascript
+order: 1000
